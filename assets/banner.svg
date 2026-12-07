@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 84" width="846" height="84">
+  <defs>
+    
+    <g id="chibi-crow-base">
+      
+      <rect x="4" y="8" width="14" height="10" fill="#18181b" />
+      <rect x="6" y="6" width="10" height="14" fill="#18181b" />
+      <rect x="8" y="10" width="8" height="7" fill="#27272a" />
+      
+      <rect x="1" y="13" width="3" height="3" fill="#09090b" />
+      <rect x="0" y="12" width="2" height="2" fill="#27272a" />
+      
+      <rect x="6" y="11" width="6" height="5" fill="#09090b" />
+      
+      <rect x="13" y="9" width="3" height="3" fill="#ffffff" />
+      <rect x="14" y="10" width="2" height="2" fill="#09090b" />
+      
+      <rect x="18" y="11" width="3" height="2" fill="#f97316" />
+      <rect x="18" y="13" width="2" height="1" fill="#ea580c" />
+      
+      <rect x="8" y="20" width="2" height="2" fill="#f97316" />
+      <rect x="12" y="20" width="2" height="2" fill="#f97316" />
+    </g>
+
+    
+    <g id="hinata-crow">
+      <use href="#chibi-crow-base" />
+      
+      <path d="M7 3h2V1h2v2h2V2h2v3h2v2H6V5h1z" fill="#f97316" />
+      <rect x="9" y="2" width="3" height="2" fill="#fb923c" />
+      
+      <rect x="7" y="12" width="1" height="3" fill="#f97316" />
+      <rect x="9" y="12" width="2" height="3" fill="#f97316" />
+    </g>
+
+    
+    <g id="kageyama-crow">
+      <use href="#chibi-crow-base" />
+      
+      <path d="M6 4h11v3h-2V6h-2v2h-2V6H9v1H6z" fill="#09090b" />
+      
+      <rect x="13" y="8" width="3" height="1" fill="#09090b" />
+      
+      <rect x="8" y="12" width="2" height="3" fill="#f97316" />
+    </g>
+
+    
+    <g id="tsukki-crow">
+      <use href="#chibi-crow-base" />
+      
+      <path d="M6 3h3V2h3v1h4v3H6z" fill="#facc15" />
+      <rect x="8" y="2" width="4" height="2" fill="#fef08a" />
+      
+      <rect x="12" y="9" width="5" height="3" fill="#ffffff" opacity="0.85" />
+      <rect x="13" y="10" width="3" height="2" fill="#18181b" />
+      
+      <rect x="7" y="12" width="1" height="3" fill="#f97316" />
+      <rect x="9" y="12" width="1" height="3" fill="#f97316" />
+    </g>
+
+    
+    <g id="noya-crow">
+      <use href="#chibi-crow-base" />
+      
+      <path d="M5 2h2V0h2v2h2V0h2v3h3v3H5z" fill="#09090b" />
+      <rect x="13" y="2" width="3" height="3" fill="#facc15" />
+      
+      <rect x="8" y="12" width="2" height="3" fill="#f97316" />
+    </g>
+
+    
+    <g id="volleyball">
+      <rect x="2" y="0" width="4" height="8" fill="#facc15" />
+      <rect x="0" y="2" width="8" height="4" fill="#2563eb" />
+      <rect x="2" y="2" width="4" height="4" fill="#ffffff" />
+    </g>
+  </defs>
+
+  
+  <rect width="846" height="84" fill="#f8fafc" />
+  
+  <rect x="0" y="0" width="846" height="58" fill="#eff6ff" />
+  
+  <path d="M70 16h24v4h8v4H62v-4h8z" fill="#ffffff" />
+  <path d="M540 12h30v4h10v4h-50v-4h10z" fill="#ffffff" />
+  <path d="M730 20h20v4h6v4h-32v-4h6z" fill="#ffffff" />
+
+  
+  <rect y="64" width="846" height="20" fill="#fde68a" />
+  <rect y="64" width="846" height="2" fill="#f97316" />
+  <rect y="74" width="846" height="1" fill="#fcd34d" />
+  
+  <rect x="250" y="64" width="2" height="20" fill="#ffffff" />
+  <rect x="422" y="64" width="2" height="20" fill="#ffffff" />
+  <rect x="594" y="64" width="2" height="20" fill="#ffffff" />
+
+  
+  <rect x="36" y="14" width="96" height="24" fill="#18181b" stroke="#f97316" stroke-width="2" />
+  <text x="84" y="30" fill="#ffffff" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle" letter-spacing="2">FLY • 飛べ</text>
+
+  
+  <rect x="421" y="32" width="4" height="34" fill="#64748b" />
+  <rect x="420" y="30" width="6" height="2" fill="#f97316" />
+  <rect x="330" y="34" width="186" height="14" fill="#cbd5e1" opacity="0.45" />
+  <rect x="330" y="34" width="186" height="1" fill="#475569" />
+  <rect x="330" y="39" width="186" height="1" fill="#94a3b8" />
+  <rect x="330" y="44" width="186" height="1" fill="#94a3b8" />
+  <rect x="330" y="48" width="186" height="1" fill="#475569" />
+
+  
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="285 42; 285 32; 285 42; 285 36; 285 42" keyTimes="0; 0.25; 0.5; 0.75; 1" dur="1.6s" repeatCount="indefinite" />
+    <use href="#hinata-crow" />
+  </g>
+
+  
+  <g transform="translate(412, 8)">
+    <use href="#kageyama-crow" />
+  </g>
+
+  
+  <g transform="translate(530, 42)">
+    <use href="#tsukki-crow" />
+  </g>
+
+  
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="660 42; 660 35; 660 42" dur="1.2s" repeatCount="indefinite" />
+    <use href="#noya-crow" />
+  </g>
+
+  
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="312 46; 365 18; 423 14; 480 20; 520 48; 480 20; 423 14; 365 18; 312 46" keyTimes="0; 0.125; 0.25; 0.375; 0.5; 0.625; 0.75; 0.875; 1" dur="3.4s" repeatCount="indefinite" />
+    <use href="#volleyball" />
+  </g>
+</svg>
