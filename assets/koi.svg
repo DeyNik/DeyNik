@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 56" width="846" height="56">
+  <defs>
+    <linearGradient id="water" x1="0" x2="1">
+      <stop offset="0" stop-color="#0b2533"/>
+      <stop offset="0.5" stop-color="#12394a"/>
+      <stop offset="1" stop-color="#0b2533"/>
+    </linearGradient>
+    <g id="koi">
+      <path d="M-21 0C-30-3-36-12-45-11C-39-4-39 4-45 11C-36 12-30 3-21 0Z" fill="#f28c38">
+        <animateTransform attributeName="transform" type="rotate" values="-14 -21 0;14 -21 0;-14 -21 0" dur="0.9s" repeatCount="indefinite"/>
+      </path>
+      <path d="M4-7L-6-15L-5-6ZM4 7L-6 15L-5 6Z" fill="#f6b27a"/>
+      <path d="M30 0C22-11 0-11-22-3V3C0 11 22 11 30 0Z" fill="#f7f3ea"/>
+      <ellipse cx="13" cy="-2" rx="8" ry="5" fill="#e8622c"/>
+      <ellipse cx="-7" cy="1" rx="7" ry="4" fill="#e8622c"/>
+      <circle cx="23" cy="-3" r="1.4" fill="#111"/>
+    </g>
+  </defs>
+  <rect width="846" height="56" rx="8" fill="url(#water)"/>
+  <g fill="none" stroke="#7fc4d6" opacity="0.4">
+    <circle cx="210" cy="28" r="2">
+      <animate attributeName="r" values="2;22" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="640" cy="30" r="2">
+      <animate attributeName="r" values="2;20" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0" dur="5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="-60 22" to="906 22" dur="18s" repeatCount="indefinite"/>
+    <use href="#koi"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="906 40" to="-60 40" dur="25s" repeatCount="indefinite"/>
+    <use href="#koi" transform="scale(-0.65 0.65)"/>
+  </g>
+</svg>
