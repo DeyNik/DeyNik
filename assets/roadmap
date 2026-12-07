@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" width="480" height="190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">
+  <text x="10" y="22" fill="#58a6ff" font-size="17" font-weight="600">Learning roadmap</text>
+  <g fill="#8b949e">
+    <text x="10" y="54">Data structures and algorithms</text>
+    <text x="10" y="82">Machine learning and deep learning</text>
+    <text x="10" y="110">Programming fundamentals (CS106A)</text>
+    <text x="10" y="138">Systems (CS106B, CS107)</text>
+    <text x="10" y="166">Open-source contributions</text>
+  </g>
+  <g font-size="12" text-anchor="middle">
+    <g fill="#3fb950">
+      <text x="420" y="54">● In progress</text>
+      <text x="420" y="82">● In progress</text>
+      <text x="420" y="110">● In progress</text>
+    </g>
+    <g fill="#d29922">
+      <text x="420" y="138">○ Upcoming</text>
+      <text x="420" y="166">○ Upcoming</text>
+    </g>
+  </g>
+</svg>
