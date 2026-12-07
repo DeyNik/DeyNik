@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="50%" valign="top"><img src="metrics.overview.svg" width="100%" alt="Overview"></td>
-    <td width="50%" valign="top"><img src="metrics.achievements.svg" width="100%" alt="Achievements"></td>
+    <td width="50%" valign="top"><img src="assets/achievements.svg" width="100%" alt="Achievements"></td>
   </tr>
   <tr>
     <td colspan="2"><img src="assets/koi.svg" width="100%" alt="Koi pond"></td>
