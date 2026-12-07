@@ -4,18 +4,18 @@
     <td width="50%" valign="top"><img src="assets/achievements.svg" width="100%" alt="Achievements"></td>
   </tr>
   <tr>
-    <td colspan="2"><img src="assets/koi.svg" width="100%" alt="Koi pond"></td>
+    <td colspan="2"><img src="assets/banner.svg" width="100%" alt="Koi pond"></td>
   </tr>
   <tr>
     <td valign="top"><img src="metrics.isocalendar.svg" width="100%" alt="Commit calendar"></td>
     <td valign="top"><img src="metrics.calendar.svg" width="100%" alt="All years"></td>
   </tr>
   <tr>
-    <td valign="top"><img src="metrics.habits.svg" width="100%" alt="Coding habits"></td>
     <td valign="top"><img src="metrics.languages.svg" width="100%" alt="Languages"></td>
-  </tr>
-  <tr>
     <td valign="top"><img src="metrics.followup.svg" width="100%" alt="Pull requests and issues"></td>
-    <td valign="top"><img src="assets/roadmap.svg" width="100%" alt="Learning roadmap"></td>
   </tr>
+  <!-- <tr>
+    <td valign="top"><img src="metrics.habits.svg" width="100%" alt="Coding habits"></td> 
+    <td valign="top"><img src="assets/roadmap.svg" width="100%" alt="Learning roadmap"></td>
+  </tr> -->
 </table>
