@@ -1,17 +1,52 @@
-# About Me:
-<br>👨‍💻 Product Engineer | Azure | Angular | ASP.NET | Python | AI Enthusiast<br><br>Junior Engineer specializing in Azure, Angular, and ASP.NET for cloud and web development. <br>I enjoy using Python to enhance projects and streamline processes. Currently exploring AI and machine learning to drive innovation. <br>Let’s collaborate and build something great!
 
+<h1 align="center">Hi, I'm Nikita</h1>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/nikita-dey-4999ba1b2/) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/Nikk) 
+<p align="center">
+  Software Engineer | AI/ML Enthusiast
+</p>
 
-# 💻 Tech Stack:
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=DeyNik&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=DeyNik&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=DeyNik&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  Building intelligent applications, search systems,
+  and AI-powered solutions.
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=DeyNik&icon=5&color=8)](https://visitcount.itsvg.in)
 
+### About me
+
+- Software Engineer working across full-stack development and AI.
+- Interested in Machine Learning, RAG, AI Agents and intelligent search.
+- Currently strengthening my foundations in Python, DSA and ML.
+- Always learning and building something new.
+
+### Tech stack
+
+Python · C# · .NET · Angular · SQL Server
+Azure · Azure AI Search · Machine Learning
+
+### Featured projects
+
+- [HybridTableRag](https://github.com/DeyNik/HybridTableRag)
+- [NutriScan](https://github.com/DeyNik/NutriScan)
+- [AgencySystem](https://github.com/DeyNik/AgencySystem)
+- [dsa-learning-log](https://github.com/DeyNik/dsa-learning-log)
+
+---
+
+### Languages
+
+<p align="center">
+  <img src="./metrics.languages.svg" width="70%" />
+</p>
+
+### GitHub activity
+
+<p align="center">
+  <img src="./metrics.calendar.svg" width="90%" />
+</p>
+
+### Achievements
+
+<p align="center">
+  <img src="./metrics.svg" width="90%" />
+</p>
