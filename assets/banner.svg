@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 56" width="846" height="56" shape-rendering="crispEdges">
+  <defs>
+    <g id="crow" fill="#14141f">
+      <path d="M3 5h11v1h-1v1h-2v1h-6v-1h-2zM11 3h3v2h-3zM0 4h2v1h1v2h-2v-1h-1z"/>
+      <path d="M14 4h2v1h-2z" fill="#4a4a5a"/>
+      <path d="M12 3h1v1h-1z" fill="#fff"/>
+      <path d="M5 5v-2h-1v-2h-1v-1h3v1h2v2h1v2z">
+        <animate attributeName="opacity" values="1;0" calcMode="discrete" dur="0.5s" repeatCount="indefinite"/>
+      </path>
+      <path d="M5 6h5v1h-1v2h-2v2h-2v-1h-1z" opacity="0">
+        <animate attributeName="opacity" values="0;1" calcMode="discrete" dur="0.5s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </defs>
+
+  <rect width="846" height="56" fill="#8e9ccf"/>
+  <rect y="28" width="846" height="28" fill="#a9a8d6"/>
+  <path d="M760 8h12v4h4v12h-4v4h-12v-4h-4v-12h4z" fill="#fdf6d8"/>
+  <path d="M0 56v-8h60v-4h40v8h120v-6h30v6h180v-10h24v10h170v-5h50v5h100v-7h40v7h32v4z" fill="#3b3a5c"/>
+
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="-60 6" to="860 6" dur="14s" repeatCount="indefinite"/>
+    <use href="#crow" transform="scale(3)"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="-140 24" to="860 24" dur="19s" repeatCount="indefinite"/>
+    <use href="#crow" transform="scale(2)"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="-220 4" to="860 4" dur="23s" repeatCount="indefinite"/>
+    <use href="#crow" transform="scale(2)"/>
+  </g>
+</svg>
