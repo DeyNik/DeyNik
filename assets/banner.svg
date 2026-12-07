@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 72" width="846" height="72" shape-rendering="crispEdges">
+  <defs>
+    <g id="tree">
+      <path d="M18 30h6v22h-6zM12 32h6v4h-6zM24 28h6v4h-6z" fill="#6b4a3a"/>
+      <path d="M12 4h18v4h8v6h6v14h-6v6h-10v-4h-12v4H6v-6H0V16h4V8h8z" fill="#f4a6c0"/>
+      <path d="M12 8h10v4h-10zM6 16h8v6H6zM28 12h8v4h-8zM20 20h8v4h-8z" fill="#ffd1df"/>
+      <path d="M34 24h8v4h-8zM8 28h8v4H8zM26 30h6v4h-6z" fill="#d9779c"/>
+    </g>
+    <path id="petal" d="M0 0h4v2h2v2H2V2H0z" fill="#ffc2d6"/>
+  </defs>
+
+  <rect width="846" height="72" fill="#bfe3f5"/>
+  <rect y="36" width="846" height="36" fill="#d9eff8"/>
+
+  <path d="M300 60v-6h20v-6h20v-6h20v-8h20v-8h20v-8h40v8h20v8h20v8h20v6h20v6h20v6z" fill="#8fa8cc"/>
+  <path d="M400 18h40v8h12v8h-10v-4h-10v6h-10v-6h-12v4h-22v-8h12z" fill="#fff"/>
+
+  <rect y="58" width="846" height="14" fill="#8cc46f"/>
+  <rect y="66" width="846" height="6" fill="#6fa857"/>
+
+  <use href="#tree" x="20" y="10"/>
+  <use href="#tree" x="90" y="16"/>
+  <use href="#tree" x="220" y="14"/>
+  <use href="#tree" x="580" y="14"/>
+  <use href="#tree" x="710" y="8"/>
+  <use href="#tree" x="780" y="16"/>
+
+  <g><animateTransform attributeName="transform" type="translate" from="60 -6" to="130 76" dur="7s" repeatCount="indefinite"/><use href="#petal"/></g>
+  <g><animateTransform attributeName="transform" type="translate" from="190 -6" to="270 76" dur="9s" repeatCount="indefinite"/><use href="#petal"/></g>
+  <g><animateTransform attributeName="transform" type="translate" from="330 -6" to="390 76" dur="11s" repeatCount="indefinite"/><use href="#petal"/></g>
+  <g><animateTransform attributeName="transform" type="translate" from="500 -6" to="590 76" dur="8s" repeatCount="indefinite"/><use href="#petal"/></g>
+  <g><animateTransform attributeName="transform" type="translate" from="640 -6" to="700 76" dur="10s" repeatCount="indefinite"/><use href="#petal"/></g>
+  <g><animateTransform attributeName="transform" type="translate" from="750 -6" to="830 76" dur="6s" repeatCount="indefinite"/><use href="#petal"/></g>
+</svg>
