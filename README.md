@@ -2,7 +2,7 @@
 <h1 align="center">Developer Dashboard</h1>
 
 <p align="center">
-  <img src="./koi/koi.gif" width="100%" alt="My GitHub Koi"/>
+  <img src="./koi/koi.gif" width="480" alt="My GitHub Koi"/>
 </p>
 
 <h2 align="center">GitHub Overview</h2>
