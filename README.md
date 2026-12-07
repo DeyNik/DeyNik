@@ -1,42 +1,21 @@
-
-<h1 align="center">Developer Dashboard</h1>
-
-<p align="center">
-  <img src="./koi/koi.gif" width="480" alt="My GitHub Koi"/>
-</p>
-
-<h2 align="center">GitHub Overview</h2>
-<p align="center">
-  <img src="./metrics.svg" width="100%" alt="GitHub Overview"/>
-</p>
-
-<h2 align="center">Contribution Activity</h2>
-<p align="center">
-  <img src="./metrics.isocalendar.svg" width="100%" alt="Isometric Calendar"/>
-  <img src="./metrics.calendar.svg" width="100%" alt="Contribution Calendar"/>
-  <img src="./metrics.habits.svg" width="100%" alt="Coding Habits"/>
-</p>
-
-<h2 align="center">Technical Skills</h2>
-<p align="center">
-  <img src="./metrics.languages.svg" width="100%" alt="Programming Languages"/>
-  <img src="./metrics.topics.svg" width="100%" alt="Technical Interests"/>
-</p>
-
-<h2 align="center">Engineering Impact</h2>
-<p align="center">
-  <img src="./metrics.notable.svg" width="100%" alt="Notable Contributions"/>
-  <img src="./metrics.discussions.svg" width="100%" alt="GitHub Discussions"/>
-  <img src="./metrics.followup.svg" width="100%" alt="Issues and Pull Requests"/>
-</p>
-
-<h2 align="center">Achievements</h2>
-<p align="center">
-  <img src="./metrics.achievements.svg" width="100%" alt="GitHub Achievements"/>
-</p>
-
-<h2 align="center">Developer Interests</h2>
-<p align="center">
-  <img src="./metrics.stars.svg" width="100%" alt="Starred Repositories"/>
-  <img src="./metrics.skyline.svg" width="100%" alt="GitHub Skyline"/>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="metrics.overview.svg" width="100%" alt="Overview"></td>
+    <td width="50%" valign="top"><img src="metrics.achievements.svg" width="100%" alt="Achievements"></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="assets/koi.svg" width="100%" alt="Koi pond"></td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="metrics.isocalendar.svg" width="100%" alt="Commit calendar"></td>
+    <td valign="top"><img src="metrics.calendar.svg" width="100%" alt="All years"></td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="metrics.habits.svg" width="100%" alt="Coding habits"></td>
+    <td valign="top"><img src="metrics.languages.svg" width="100%" alt="Languages"></td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="metrics.followup.svg" width="100%" alt="Pull requests and issues"></td>
+    <td valign="top"><img src="assets/roadmap.svg" width="100%" alt="Learning roadmap"></td>
+  </tr>
+</table>
