@@ -5,13 +5,12 @@ on:
   schedule:
     - cron: "20 0 * * *"
   workflow_dispatch:
-  push:
-    paths:
-      - ".github/workflows/koi.yml"
 
 permissions: {}
 
-concurrency: koi
+concurrency:
+  group: git-profile-koi
+  cancel-in-progress: false
 
 jobs:
   koi:
@@ -22,10 +21,10 @@ jobs:
 
     steps:
       - name: Checkout profile repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 
       - name: Generate Koi
-        uses: yalongwastaken/git-koi@v1.1.0
+        uses: yalongwastaken/git-koi@v1.0.2
         with:
           body: asagi
           size: 768x256
@@ -45,5 +44,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git commit --quiet --message "Update GitHub Koi"
+          git commit --quiet -m "Update GitHub Koi"
           git push
