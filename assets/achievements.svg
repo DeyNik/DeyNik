@@ -10,12 +10,12 @@
   <g font-size="12" text-anchor="middle">
     <g fill="#3fb950">
       <text x="420" y="54">● Earned</text>
-      <text x="420" y="82">● Earned</text>
+      <text x="420" y="82">○ Pending</text>
     </g>
     <g fill="#d29922">
-      <text x="420" y="110">○ Upcoming</text>
-      <text x="420" y="138">○ Upcoming</text>
-      <text x="420" y="166">○ Upcoming</text>
+      <text x="420" y="110">● Earned</text>
+      <text x="420" y="138">○ Pending</text>
+      <text x="420" y="166">○ Pending</text>
     </g>
   </g>
 </svg>
