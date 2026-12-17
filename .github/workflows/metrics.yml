@@ -43,7 +43,15 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
           config_timezone: Asia/Kolkata
-
+          extras_css: |
+            @keyframes rainbow {
+              from { filter: hue-rotate(0deg) saturate(1.7); }
+              to   { filter: hue-rotate(360deg) saturate(1.7); }
+            }
+            foreignObject svg {
+              animation: rainbow 8s linear infinite;
+            }
+      
       - name: All years calendar
         if: ${{ !cancelled() }}
         uses: lowlighter/metrics@latest
@@ -52,7 +60,7 @@ jobs:
           filename: metrics.calendar.svg
           base: ""
           plugin_calendar: yes
-          plugin_calendar_limit: 2
+          plugin_calendar_limit: 1
 
       - name: Habits
         if: ${{ !cancelled() }}
