@@ -7,6 +7,10 @@
    <td colspan="2"><img src="metrics.garden.svg" width="100%" alt="Contribution Garden"></td>
   </tr>
   <tr>
+    <td valign="top"><img src="metrics.isocalendar.svg" width="100%" alt="Commit calendar"></td>
+    <td valign="top"><img src="metrics.calendar.svg" width="100%" alt="All years"></td>
+  </tr>
+  <tr>
     <td valign="top"><img src="metrics.languages.svg" width="100%" alt="Languages"></td>
     <td valign="top"><img src="metrics.followup.svg" width="100%" alt="Pull requests and issues"></td>
   </tr>
