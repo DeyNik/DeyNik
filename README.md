@@ -8,7 +8,10 @@
   </tr>
   <tr>
     <td valign="top"><img src="metrics.isocalendar.svg" width="100%" alt="Commit calendar"></td>
-    <td valign="top"><img src="metrics.calendar.svg" width="100%" alt="All years"></td>
+    <td valign="top"><img src="metrics.calendar.svg" width="100%" alt="All years">
+    <br>
+    <td valign="top"><img src="cat-festival.svg" width="100%" alt="All years">
+    </td>
   </tr>
   <tr>
     <td valign="top"><img src="metrics.languages.svg" width="100%" alt="Languages"></td>
