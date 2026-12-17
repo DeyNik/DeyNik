@@ -94,7 +94,7 @@ jobs:
           repositories_batch: 25
           plugin_followup: yes
           plugin_followup_sections: all
-          plugin_notable: yes
+          plugin_notable: no
           plugin_notable_from: all
           plugin_notable_self: yes
           plugin_notable_types: commit,pull_request,issue
