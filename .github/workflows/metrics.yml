@@ -83,7 +83,6 @@ jobs:
           plugin_languages_limit: 6
           plugin_languages_ignored: html, css
 
-      
       - name: Collaboration
         if: ${{ !cancelled() }}
         uses: lowlighter/metrics@latest
@@ -91,10 +90,6 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: metrics.followup.svg
           base: ""
-          repositories_batch: 25
           plugin_followup: yes
-          plugin_followup_sections: all
-          plugin_notable: no
-          plugin_notable_from: all
-          plugin_notable_self: yes
-          plugin_notable_types: commit,pull_request,issue
+          plugin_followup_sections: user
+          plugin_notable: yes
