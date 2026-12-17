@@ -93,7 +93,7 @@ jobs:
           base: ""
           repositories_batch: 25
           plugin_followup: yes
-          plugin_followup_sections: user
+          plugin_followup_sections: all
           plugin_notable: yes
-          plugin_notable_from: user
+          plugin_notable_from: all
           plugin_notable_self: yes
