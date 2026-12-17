@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+<title id="title">My Contribution Garden</title>
+<desc id="desc">A bright animated garden under a blue sky. Flowers sway, clouds drift, butterflies flutter, and plants grow from GitHub contributions.</desc>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#54c8f4"/><stop offset=".68" stop-color="#b9edff"/><stop offset="1" stop-color="#e4fbff"/>
+  </linearGradient>
+  <linearGradient id="hillBack" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#a8e77d"/><stop offset="1" stop-color="#69ca72"/>
+  </linearGradient>
+  <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#55c96e"/><stop offset="1" stop-color="#279b5b"/>
+  </linearGradient>
+  <linearGradient id="path" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#f9dca0"/><stop offset="1" stop-color="#eebc73"/>
+  </linearGradient>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3"/>
+  </filter>
+  <g id="flower">
+    <path d="M0 0 Q-2 -13 0 -24" fill="none" stroke="#26884d" stroke-width="3" stroke-linecap="round"/>
+    <path d="M0 -11 Q-13 -18 -13 -9 Q-8 -5 0 -8 M0 -15 Q12 -24 14 -15 Q9 -10 0 -12" fill="#64bd55" stroke="#26884d" stroke-width="1"/>
+    <g fill="#ff78a8" stroke="#f45b91" stroke-width=".7">
+      <ellipse cy="-30" ry="7" rx="4"/><ellipse cy="-30" ry="7" rx="4" transform="rotate(72 0 -30)"/>
+      <ellipse cy="-30" ry="7" rx="4" transform="rotate(144 0 -30)"/><ellipse cy="-30" ry="7" rx="4" transform="rotate(216 0 -30)"/>
+      <ellipse cy="-30" ry="7" rx="4" transform="rotate(288 0 -30)"/>
+    </g><circle cy="-30" r="4.2" fill="#ffd45e"/>
+  </g>
+  <g id="sprout">
+    <path d="M0 0 Q0 -11 0 -18" stroke="#27894e" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M0 -12 Q-15 -24 -17 -13 Q-12 -5 0 -9" fill="#8bdc65" stroke="#399e54" stroke-width="1"/>
+    <path d="M0 -15 Q13 -29 18 -18 Q14 -8 0 -11" fill="#a6e96c" stroke="#399e54" stroke-width="1"/>
+  </g>
+  <g id="tree">
+    <path d="M0 0 L-2 -42 L5 -42 L7 0Z" fill="#9a623d"/>
+    <circle cx="1" cy="-53" r="23" fill="#3aa95f"/>
+    <circle cx="-14" cy="-43" r="17" fill="#58c96e"/>
+    <circle cx="16" cy="-43" r="17" fill="#76d879"/>
+    <circle cx="0" cy="-69" r="15" fill="#4fbd68"/>
+  </g>
+</defs>
+
+<rect width="960" height="360" rx="18" fill="url(#sky)"/>
+<!-- sun and soft glow -->
+<circle cx="846" cy="66" r="39" fill="#ffe889" opacity=".35" filter="url(#soft)"/>
+<circle cx="846" cy="66" r="27" fill="#ffdf69"/>
+<g stroke="#ffd65a" stroke-width="4" stroke-linecap="round" opacity=".9">
+  <path d="M846 25v-9 M846 116v-9 M805 66h-9 M896 66h-9 M817 37l-7 -7 M882 102l-7 -7 M875 37l7 -7 M810 102l7 -7"/>
+</g>
+<!-- drifting clouds -->
+<g fill="#fff" opacity=".94">
+ <g>
+  <animateTransform attributeName="transform" type="translate" values="-150 0;980 0" dur="48s" repeatCount="indefinite"/>
+  <ellipse cx="170" cy="72" rx="39" ry="15"/><circle cx="151" cy="62" r="18"/><circle cx="174" cy="55" r="23"/><circle cx="198" cy="66" r="17"/>
+  <ellipse cx="520" cy="105" rx="34" ry="12"/><circle cx="505" cy="98" r="15"/><circle cx="525" cy="91" r="19"/><circle cx="544" cy="101" r="14"/>
+ </g>
+ <g>
+  <animateTransform attributeName="transform" type="translate" values="980 0;-180 0" dur="65s" repeatCount="indefinite"/>
+  <ellipse cx="330" cy="42" rx="32" ry="11"/><circle cx="316" cy="35" r="14"/><circle cx="336" cy="30" r="18"/><circle cx="352" cy="40" r="13"/>
+ </g>
+</g>
+
+<!-- distant hills -->
+<path d="M0 210 Q120 132 250 194 T500 184 T760 183 T960 172 V360 H0Z" fill="url(#hillBack)"/>
+<path d="M0 248 Q140 190 280 231 T540 218 T790 223 T960 205 V360 H0Z" fill="#83d76f"/>
+<!-- rolling foreground -->
+<path d="M0 269 Q170 224 335 269 T660 256 T960 253 V360 H0Z" fill="url(#hillFront)"/>
+<!-- winding sunny path -->
+<path d="M440 360 Q470 319 520 300 Q566 281 584 252 Q599 231 578 218 Q617 226 615 253 Q612 284 562 309 Q520 331 507 360Z" fill="url(#path)" opacity=".98"/>
+<path d="M469 360 Q492 325 538 305" fill="none" stroke="#fff0c7" stroke-width="3" opacity=".65"/>
+
+<!-- title and live stats -->
+<text x="34" y="39" fill="#14536b" font-family="Verdana, sans-serif" font-size="21" font-weight="bold" letter-spacing=".5">MY CONTRIBUTION GARDEN</text>
+<text x="36" y="61" fill="#286b78" font-family="Verdana, sans-serif" font-size="12">422 contributions  ·  54 active days  ·  14-day current streak</text>
+
+<!-- trees, with gentle canopy sway -->
+<g transform="translate(140 282)"><use xlink:href="#tree"/></g>
+<g transform="translate(140 229)">
+ <animateTransform attributeName="transform" type="rotate" values="-2 0 0;2 0 0;-2 0 0" dur="4.5s" repeatCount="indefinite"/>
+ <circle cx="0" cy="0" r="22" fill="#43b961"/><circle cx="-14" cy="7" r="15" fill="#63cf70"/><circle cx="14" cy="7" r="15" fill="#79dc7a"/>
+</g>
+<g transform="translate(790 294)"><use xlink:href="#tree"/></g>
+<g transform="translate(790 241)">
+ <animateTransform attributeName="transform" type="rotate" values="2 0 0;-2 0 0;2 0 0" dur="5s" repeatCount="indefinite"/>
+ <circle r="23" fill="#35a95a"/><circle cx="-15" cy="8" r="15" fill="#5ac96c"/><circle cx="15" cy="8" r="15" fill="#79d978"/>
+</g>
+
+<!-- plants growing at different heights -->
+<g transform="translate(245 300)"><use xlink:href="#sprout"/></g>
+<g transform="translate(295 316)"><use xlink:href="#flower"/></g>
+<g transform="translate(355 296)"><use xlink:href="#sprout"/></g>
+<g transform="translate(670 304)"><use xlink:href="#flower"/></g>
+<g transform="translate(720 320)"><use xlink:href="#sprout"/></g>
+<g transform="translate(855 310)"><use xlink:href="#flower"/></g>
+<g transform="translate(205 337) scale(.8)"><use xlink:href="#flower"/></g>
+<g transform="translate(615 335) scale(.85)"><use xlink:href="#sprout"/></g>
+
+<!-- flower sway -->
+<g transform="translate(420 323)">
+ <animateTransform attributeName="transform" type="rotate" values="-7 0 0;7 0 0;-7 0 0" dur="3s" repeatCount="indefinite"/>
+ <use xlink:href="#flower"/>
+</g>
+<g transform="translate(900 330)">
+ <animateTransform attributeName="transform" type="rotate" values="6 0 0;-6 0 0;6 0 0" dur="3.7s" repeatCount="indefinite"/>
+ <use xlink:href="#flower"/>
+</g>
+
+<!-- butterflies -->
+<g transform="translate(520 180)">
+ <animateTransform attributeName="transform" type="translate" values="520 180;555 157;590 175;555 192;520 180" dur="9s" repeatCount="indefinite"/>
+ <g>
+  <animateTransform attributeName="transform" type="rotate" values="-8;8;-8" dur="1.1s" repeatCount="indefinite"/>
+  <ellipse cx="-8" cy="-3" rx="8" ry="5" fill="#ff8ab3"/><ellipse cx="8" cy="-3" rx="8" ry="5" fill="#ff8ab3"/>
+  <ellipse cx="-7" cy="4" rx="6" ry="4" fill="#ffd36d"/><ellipse cx="7" cy="4" rx="6" ry="4" fill="#ffd36d"/>
+  <path d="M0 -5v13" stroke="#604b59" stroke-width="2"/>
+ </g>
+</g>
+<g transform="translate(330 208)">
+ <animateTransform attributeName="transform" type="translate" values="330 208;360 188;385 205;355 221;330 208" dur="11s" repeatCount="indefinite"/>
+ <g>
+  <animateTransform attributeName="transform" type="rotate" values="8;-8;8" dur="1.3s" repeatCount="indefinite"/>
+  <ellipse cx="-6" cy="-2" rx="7" ry="5" fill="#8b8df5"/><ellipse cx="6" cy="-2" rx="7" ry="5" fill="#8b8df5"/>
+  <ellipse cx="-5" cy="4" rx="5" ry="4" fill="#f6a5d0"/><ellipse cx="5" cy="4" rx="5" ry="4" fill="#f6a5d0"/>
+  <path d="M0 -4v11" stroke="#574e76" stroke-width="2"/>
+ </g>
+</g>
+
+<!-- little birds -->
+<g fill="none" stroke="#3986a0" stroke-width="2.5" stroke-linecap="round">
+ <path d="M690 125q8 -9 16 0q8 -9 16 0"/>
+ <path d="M730 147q6 -7 12 0q6 -7 12 0"/>
+</g>
+
+<!-- foreground sparkle details -->
+<g fill="#fff3a6">
+ <circle cx="95" cy="190" r="2.5"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" repeatCount="indefinite"/></circle>
+ <circle cx="475" cy="235" r="2"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/></circle>
+ <circle cx="745" cy="190" r="2.5"><animate attributeName="opacity" values=".2;1;.2" dur="2.1s" repeatCount="indefinite"/></circle>
+</g>
+</svg>
