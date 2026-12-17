@@ -1,10 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" width="480" height="190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">
   <text x="10" y="22" fill="#58a6ff" font-size="17" font-weight="600">Achievements</text>
-  <image x="10" y="37" width="24" height="24" src="/assets/pull-shark-bronze.png"/>
-  <image x="10" y="65" width="24" height="24" opacity="0.45" href="PASTE_QUICKDRAW_HERE"/>
-  <image x="10" y="93" width="24" height="24" href="PASTE_YOLO_HERE"/>
-  <image x="10" y="121" width="24" height="24" opacity="0.45" href="PASTE_PAIR_HERE"/>
-  <image x="10" y="149" width="24" height="24" opacity="0.45" href="PASTE_GALAXY_HERE"/>
   <g fill="#8b949e">
   <g fill="#8b949e">
     <text x="10" y="54">Pull Shark x2</text>
