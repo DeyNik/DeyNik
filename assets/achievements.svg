@@ -1,11 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" width="480" height="190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14">
   <text x="10" y="22" fill="#58a6ff" font-size="17" font-weight="600">Achievements</text>
+  <image x="10" y="37" width="24" height="24" href="https://raw.githubusercontent.com/Kxor8/Kxor8/main/assets/pull-shark-bronze.png"/>
+  <image x="10" y="67" width="24" height="24" href="https://raw.githubusercontent.com/Kxor8/Kxor8/main/assets/quickdraw.png"/>
+  <image x="10" y="97" width="24" height="24" href="https://raw.githubusercontent.com/Kxor8/Kxor8/main/assets/yolo.png"/>
+  <image x="10" y="127" width="24" height="24" href="https://raw.githubusercontent.com/Kxor8/Kxor8/main/assets/pair-extraordinaire.png"/>
+  <image x="10" y="157" width="24" height="24" href="https://raw.githubusercontent.com/Kxor8/Kxor8/main/assets/galaxy-brain.png"/>
   <g fill="#8b949e">
-    <text x="10" y="54">Pull Shark x2</text>
-    <text x="10" y="82">Quickdraw</text>
-    <text x="10" y="110">YOLO</text>
-    <text x="10" y="138">Pair Extraordinaire</text>
-    <text x="10" y="166">Galaxy Brain</text>
+    <text x="44" y="54">Pull Shark x2</text>
+    <text x="44" y="84">Quickdraw</text>
+    <text x="44" y="114">YOLO</text>
+    <text x="44" y="144">Pair Extraordinaire</text>
+    <text x="44" y="174">Galaxy Brain</text>
   </g>
   <g font-size="12" text-anchor="middle">
     <g fill="#3fb950">
