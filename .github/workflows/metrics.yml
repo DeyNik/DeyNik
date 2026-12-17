@@ -52,7 +52,7 @@ jobs:
           filename: metrics.calendar.svg
           base: ""
           plugin_calendar: yes
-          plugin_calendar_limit: 2
+          plugin_calendar_limit: 1
 
       - name: Habits
         if: ${{ !cancelled() }}
