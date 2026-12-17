@@ -4,9 +4,6 @@
     <td width="50%" valign="top"><img src="assets/achievements.svg" width="100%" alt="Achievements"></td>
   </tr>
   <tr>
-    <td colspan="2"><img src="assets/koi.svg" width="100%" alt="Koi pond"></td>
-  </tr>
-  <tr>
    <td colspan="2"><img src="metrics.garden.svg" width="100%" alt="Contribution Garden"></td>
   </tr>
   <tr>
