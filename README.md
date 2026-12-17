@@ -7,7 +7,7 @@
     <td colspan="2"><img src="assets/koi.svg" width="100%" alt="Koi pond"></td>
   </tr>
   <tr>
-   <img src="metrics.garden.svg" width="100%" alt="Contribution Garden">
+   <td colspan="2"><img src="metrics.garden.svg" width="100%" alt="Contribution Garden"></td>
   </tr>
   <tr>
     <td valign="top"><img src="metrics.languages.svg" width="100%" alt="Languages"></td>
