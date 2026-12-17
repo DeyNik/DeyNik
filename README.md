@@ -4,11 +4,14 @@
     <td width="50%" valign="top"><img src="assets/achievements.svg" width="100%" alt="Achievements"></td>
   </tr>
   <tr>
-    <td colspan="2"><img src="assets/banner.svg" width="100%" alt="Koi pond"></td>
+   <td colspan="2"><img src="metrics.garden.svg" width="100%" alt="Contribution Garden"></td>
   </tr>
   <tr>
     <td valign="top"><img src="metrics.isocalendar.svg" width="100%" alt="Commit calendar"></td>
-    <td valign="top"><img src="metrics.calendar.svg" width="100%" alt="All years"></td>
+    <td valign="top"><img src="metrics.calendar.svg" width="100%" alt="All years">
+    <br>
+    <img src="cat-festival.svg" width="100%" alt="Cat fest">
+    </td>
   </tr>
   <tr>
     <td valign="top"><img src="metrics.languages.svg" width="100%" alt="Languages"></td>
