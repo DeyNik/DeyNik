@@ -52,7 +52,13 @@ jobs:
             foreignObject svg {
               animation: rainbow 8s linear infinite;
             }
-
+            h2 { font-size: 30px !important; }
+            h3 { font-size: 24px !important; }
+            .field { font-size: 22px !important; line-height: 1.5 !important; }
+            h2 svg, h3 svg, .field svg {
+              width: 24px !important;
+              height: 24px !important;
+            }
       - name: All years calendar
         if: ${{ !cancelled() }}
         uses: lowlighter/metrics@latest
