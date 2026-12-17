@@ -10,9 +10,6 @@
  </tr>
   <tr>
     <td valign="top"><img src="metrics.garden.svg" width="100%" alt="Contribution Garden"></td>
-    <td valign="top">
-    <!--<img src="metrics.calendar.svg" width="100%" alt="2026 Contributions calendar">-->
-    <img src="metrics.isocalendar.svg" width="100%" alt="Commit calendar"></td>
   </tr>
   <tr>
     <td valign="top"><img src="metrics.languages.svg" width="100%" alt="Languages"></td>
