@@ -2,7 +2,7 @@
   <tr>
     <td width="50%" valign="top"><img src="metrics.overview.svg" width="100%" alt="Overview"></td>
      <td width="50%" valign="top" align="center">
-      <h3>Toolbox</h3>
+      <h4>Toolbox</h4>
         <img src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/Python.svg" height="42" alt="Python"/>
         <img src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/C%23.svg" height="42" alt="C#"/>
         <img src="https://raw.githubusercontent.com/gui-bus/TechIcons/main/Light/Typescript.svg" height="42" alt="TypeScript"/>
