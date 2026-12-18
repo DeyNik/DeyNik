@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="90" viewBox="0 0 800 90">
+  <style>
+    .track { animation: scroll 40s linear infinite; }
+    @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-2210px); } }
+    .pill { fill: none; stroke: #8b949e; stroke-opacity: .5; stroke-width: 1.5; }
+    .label { font: 600 14px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+    .bob { animation: bob 3s ease-in-out infinite; }
+    @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+  </style>
+  <defs>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".08" stop-color="#fff" stop-opacity="1"/>
+      <stop offset=".92" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="m"><rect width="800" height="90" fill="url(#fade)"/></mask>
+    <g id="row">
+      <g class="bob"><rect class="pill" x="5" y="25" width="120" height="40" rx="20"/><circle cx="27" cy="45" r="6" fill="#3776AB"/><text class="label" x="41" y="50">Python</text></g>
+      <g class="bob" style="animation-delay:-.2s"><rect class="pill" x="135" y="25" width="120" height="40" rx="20"/><circle cx="157" cy="45" r="6" fill="#9B4F96"/><text class="label" x="171" y="50">C#</text></g>
+      <g class="bob" style="animation-delay:-.4s"><rect class="pill" x="265" y="25" width="120" height="40" rx="20"/><circle cx="287" cy="45" r="6" fill="#3178C6"/><text class="label" x="301" y="50">TypeScript</text></g>
+      <g class="bob" style="animation-delay:-.6s"><rect class="pill" x="395" y="25" width="120" height="40" rx="20"/><circle cx="417" cy="45" r="6" fill="#F7DF1E"/><text class="label" x="431" y="50">JavaScript</text></g>
+      <g class="bob" style="animation-delay:-.8s"><rect class="pill" x="525" y="25" width="120" height="40" rx="20"/><circle cx="547" cy="45" r="6" fill="#E34F26"/><text class="label" x="561" y="50">HTML</text></g>
+      <g class="bob" style="animation-delay:-1s"><rect class="pill" x="655" y="25" width="120" height="40" rx="20"/><circle cx="677" cy="45" r="6" fill="#CC6699"/><text class="label" x="691" y="50">Sass</text></g>
+      <g class="bob" style="animation-delay:-1.2s"><rect class="pill" x="785" y="25" width="120" height="40" rx="20"/><circle cx="807" cy="45" r="6" fill="#DD0031"/><text class="label" x="821" y="50">Angular</text></g>
+      <g class="bob" style="animation-delay:-1.4s"><rect class="pill" x="915" y="25" width="120" height="40" rx="20"/><circle cx="937" cy="45" r="6" fill="#512BD4"/><text class="label" x="951" y="50">.NET</text></g>
+      <g class="bob" style="animation-delay:-1.6s"><rect class="pill" x="1045" y="25" width="120" height="40" rx="20"/><circle cx="1067" cy="45" r="6" fill="#339933"/><text class="label" x="1081" y="50">Node.js</text></g>
+      <g class="bob" style="animation-delay:-1.8s"><rect class="pill" x="1175" y="25" width="120" height="40" rx="20"/><circle cx="1197" cy="45" r="6" fill="#009688"/><text class="label" x="1211" y="50">FastAPI</text></g>
+      <g class="bob" style="animation-delay:-2s"><rect class="pill" x="1305" y="25" width="120" height="40" rx="20"/><circle cx="1327" cy="45" r="6" fill="#8b949e"/><text class="label" x="1341" y="50">Flask</text></g>
+      <g class="bob" style="animation-delay:-2.2s"><rect class="pill" x="1435" y="25" width="120" height="40" rx="20"/><circle cx="1457" cy="45" r="6" fill="#0078D4"/><text class="label" x="1471" y="50">Azure</text></g>
+      <g class="bob" style="animation-delay:-2.4s"><rect class="pill" x="1565" y="25" width="120" height="40" rx="20"/><circle cx="1587" cy="45" r="6" fill="#336791"/><text class="label" x="1601" y="50">PostgreSQL</text></g>
+      <g class="bob" style="animation-delay:-2.6s"><rect class="pill" x="1695" y="25" width="120" height="40" rx="20"/><circle cx="1717" cy="45" r="6" fill="#CC2927"/><text class="label" x="1731" y="50">SQL Server</text></g>
+      <g class="bob" style="animation-delay:-2.8s"><rect class="pill" x="1825" y="25" width="120" height="40" rx="20"/><circle cx="1847" cy="45" r="6" fill="#2496ED"/><text class="label" x="1861" y="50">Docker</text></g>
+      <g class="bob" style="animation-delay:-3s"><rect class="pill" x="1955" y="25" width="120" height="40" rx="20"/><circle cx="1977" cy="45" r="6" fill="#F05032"/><text class="label" x="1991" y="50">Git</text></g>
+      <g class="bob" style="animation-delay:-3.2s"><rect class="pill" x="2085" y="25" width="120" height="40" rx="20"/><circle cx="2107" cy="45" r="6" fill="#8b949e"/><text class="label" x="2121" y="50">GitHub</text></g>
+    </g>
+  </defs>
+  <g mask="url(#m)">
+    <g class="track">
+      <use xlink:href="#row" href="#row"/>
+      <use xlink:href="#row" href="#row" x="2210"/>
+    </g>
+  </g>
+</svg>
